@@ -1,0 +1,6 @@
+*
+!ts/**/*
+!package.json
+!README.md
+!index.js
+

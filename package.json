@@ -1,0 +1,15 @@
+{
+  "name": "@gdframe/tpl",
+  "version": "0.0.1",
+  "author": "hotcacao1991",
+  "license": "MIT",
+  "description": "",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hotcacao/gdframe-tpl.git"
+  },
+  "bugs": {
+    "url": "https://github.com/hotcacao/gdframe-tpl/issues"
+  },
+  "homepage": "https://github.com/hotcacao/gdframe-tpl"
+}
